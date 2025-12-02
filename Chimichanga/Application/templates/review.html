@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/static/Images/Deadpoolch.png" type="image/png">
+    <link rel="stylesheet" href="/static/CSStuff/review.css">
+    <script src="https://kit.fontawesome.com/72995735e9.js" crossorigin="anonymous"></script>
+    <title>Review</title>
+</head>
+<body>
+    <script>
+                document.addEventListener("DOMContentLoaded", () => {
+            const toTop = document.querySelector(".to-top");
+
+            window.addEventListener("scroll", () => {
+                if (window.pageYOffset > 100) {
+                    toTop.classList.add("active");
+                } else {
+                    toTop.classList.remove("active");
+                }
+            });
+
+            toTop.addEventListener("click", (e) => {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+        });
+
+    </script>
+    <nav class="navbar">
+        <ul>
+            <li><a href="about.html">About WTF</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="ingredient.html">How to Cook</a></li>
+            <li><a href="review.html">Leave a Comment</a></li>
+            <li><a href="index.html">Home</a></li>
+        </ul>
+        <!-- Social Icons Section -->
+        <div class="social-icons">
+            <a href="https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fdeadpool%2F%3Fhl%3Den" target="_blank">
+                <i id="insta" class="fa-brands fa-instagram fa-beat-fade fa-2xl"></i>
+            </a>
+            <a href="https://x.com/deadpool?lang=en" target="_blank">
+                <i id="x" class="fa-brands fa-x-twitter fa-bounce fa-2xl"></i>
+            </a>
+        </div>
+        
+    </nav>
+
+    <div class="everything">
+        <form action="/submit" method="POST">
+            <label id="name" for="name" >Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your Name"><br><br>
+            
+            
+            <textarea id="message" name="message" rows="4" cols="50" placeholder="What you thinkin' about?"></textarea><br><br>
+            
+            <input type="submit" value="Let's f**king go!">
+          </form>
+    
+        <img src="/static/Images/review-image.jpg" alt="Review Image">
+    </div>
+
+
+    <a href="#" class="to-top">
+        <i class="fa-sharp fa-solid fa-arrow-up fa-flip"></i>
+    </a>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="#">CIA (Cyprus In Awesomeness)</a></li>
+                        <li><a href="#">BTS (Banana Tasting Squad)</a></li>
+                        <li><a href="#">NBA (Naughty Bouncing Apples)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Careers</h4>
+                    <ul>
+                        <li><a href="#">Let Us Cook! (Kitchern Job)</a></li>
+                        <li><a href="#">Let Us K*ll! (Mercenary Job)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact <del>Your Mom</del> Us</h4>
+                    <ul>
+                        <li><a href="#">Locate</a></li>
+                        <li><a href="#">Beg for Help</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>   
+</body>
+</html>

@@ -1,0 +1,13 @@
+Item_ID ,  Product_Name  , Price (USD) , Available_Stock , Last_Review_Date , Notes 
+ 
+ 1001  , "Adjustable Wrench (Large)" , 25.50 , 150 , 2024-09-10 , "Popular item; high rating" 
+ 
+ 1002, "Safety Goggles (UV Protected)", 12.99, 45, 2024-09-15, "Standard size"
+ 
+ 1003  ,  Hammer - Claw , '18.75' , 75 A , 09/20/2024 ,  "  "
+ 
+1004, Screwdriver Set (20 pc)  , 42.00  ,  120,   2024-09-25, "Newest shipment"
+ 
+ 1005  ,  "Level, Magnetic 12 in" , twenty-three dollars , 30, 2024-10-01, "Low stock warning" 
+ 
+ 1006 , Drill Bits ( Assorted) , 9.50 , TRUE , 2024-10-05, "Small, easily lost parts"

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooking Tutorial</title>
+    <link rel="stylesheet" href="/static/CSStuff/ingredient.css">
+    <link rel="icon" href="/static/Images/Deadpoolch.png" type="image/png">
+    <script src="https://kit.fontawesome.com/72995735e9.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <script>
+            document.addEventListener("DOMContentLoaded", () => {
+            const toTop = document.querySelector(".to-top");
+
+            window.addEventListener("scroll", () => {
+                if (window.pageYOffset > 100) {
+                    toTop.classList.add("active");
+                } else {
+                    toTop.classList.remove("active");
+                }
+            });
+
+            toTop.addEventListener("click", (e) => {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+        });
+    </script>
+    <nav class="navbar">
+        <ul>
+            <li><a href="about.html">About WTF</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="ingredient.html">How to Cook</a></li>
+            <li><a href="review.html">Leave a Comment</a></li>
+            <li><a href="index.html">Home</a></li>
+        </ul>
+        <!-- Social Icons Section -->
+        <div class="social-icons">
+            <a href="https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fdeadpool%2F%3Fhl%3Den" target="_blank">
+                <i id="insta" class="fa-brands fa-instagram fa-beat-fade fa-2xl"></i>
+            </a>
+            <a href="https://x.com/deadpool?lang=en" target="_blank">
+                <i id="x" class="fa-brands fa-x-twitter fa-bounce fa-2xl"></i>
+            </a>
+        </div>
+        
+    </nav>
+
+    <h1>How to cook: </h1>
+    <img class="first_img" src="/static/Images/How to Cook/image.jpg" alt="first_image">
+    <p id="chicken">Chicken Chimichangas</p>
+
+    <img class="second_img" src="/static/Images/How to Cook/first_page.jpg" alt="second_img">
+
+    
+    <a href="#" class="to-top">
+        <i class="fa-sharp fa-solid fa-arrow-up fa-flip"></i>
+    </a>
+
+
+    <div class="info-container">
+        <div class="ingredients">
+            <h2>Ingredients</h2>
+            <ul>
+                <li>2 cups cooked chicken, chopped or shredded</li>
+                <li>1 can refried beans</li>
+                <li>1/2 cup salsa, your favorite kind</li>
+                <li>1 teaspoon <span>cumin</span></li>
+                <li>1/2 teaspoon <span>dried oregano leaves</span>, crushed</li>
+                <li>1 teaspoon <span>chili powder</span></li>
+                <li>1 cup shredded cheese, cheddar or Mexican blend</li>
+                <li>2 green onions, chopped</li>
+                <li>3 Tablespoons oil (vegetable or canola oil)</li>
+                <li>6 large flour tortillas</li>
+            </ul>
+        </div>
+    
+        <div class="nutrition">
+            <h2>Nutrition</h2>
+            <ul>
+                <li>Calories: 263 kcal</li>
+                <li>Carbohydrates: 7 g</li>
+                <li>Protein: 17 g</li>
+                <li>Fat: 17 g</li>
+                <li>Saturated Fat: 4 g</li>
+                <li>Cholesterol: 50 mg</li>
+                <li>Sodium: 557 mg</li>
+                <li>Potassium: 197 mg</li>
+                <li>Fiber: 2 g</li>
+                <li>Sugar: 2 g</li>
+                <li>Calcium: 129 mg</li>
+                <li>Iron: 1.6 mg</li>
+                <li>Vitamin A: 440 IU</li>
+                <li>Vitamin C: 1.2 mg</li>
+            </ul>
+        </div>
+    </div>
+    
+
+    <h2 id="instruction">Instructions</h2>
+    <ol class="instructions">
+        <li>1.&nbspCook chicken breasts in a frying pan until tender and no longer pink. Allow to rest for a few minutes before chopping.</li>
+        <li>2.&nbspAdd refried beans, chicken, cheese, salsa, spices, and green onions to a mixing bowl and combine.</li>
+        <li>3.&nbspPlace about ½ cup of the chicken mixture in the center of each tortilla.</li>
+        <li>4.&nbspFold opposite sides over filling and roll up like a burrito.</li>
+        <li>
+            5.&nbspFor baked chimichangas, preheat oven to 400 degrees F. Brush chimichangas lightly with oil and bake for about 25 minutes until golden and crispy.
+        </li>
+        <li>
+            6.&nbspFor pan-fried chimichangas, heat a skillet over medium heat. Once hot, add oil to the skillet and place chimichangas seam side down. Turn lightly every 2-30 seconds until lightly golden on all sides.
+        </li>
+        <li>7.&nbspServe warm, topped with salsa and sour cream, and a side of Authentic Mexican Rice.</li>
+    </ol>
+    
+
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="#">CIA (Cyprus In Awesomeness)</a></li>
+                        <li><a href="#">BTS (Banana Tasting Squad)</a></li>
+                        <li><a href="#">NBA (Naughty Bouncing Apples)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Careers</h4>
+                    <ul>
+                        <li><a href="#">Let Us Cook! (Kitchern Job)</a></li>
+                        <li><a href="#">Let Us K*ll! (Mercenary Job)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact <del>Your Mom</del> Us</h4>
+                    <ul>
+                        <li><a href="#">Locate</a></li>
+                        <li><a href="#">Beg for Help</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

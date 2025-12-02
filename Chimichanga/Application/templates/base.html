@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Deadpool's Chimichanga{% endblock %}</title>
+    <link rel="icon" href="/static/Images/Deadpoolch.png" type="image/png">
+    <link rel="stylesheet" href="/static/CSStuff/index.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Rubik+Wet+Paint&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/72995735e9.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Chatbot widget (appears everywhere) -->
+    <div id="chat-widget">
+        <div id="chat-header" onclick="toggleChat()">Need Help?</div>
+        <div id="chat-body" style="display:none;">
+            <div id="chat-messages"></div>
+            <input id="userQ" placeholder="Ask me about the site">
+            <button onclick="askQuestion()">Ask</button>
+            <div id="answer"></div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='chat.js') }}"></script>
+
+    <!-- Navbar (appears everywhere) -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="about.html">About WTF</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="ingredient.html">How to Cook</a></li>
+            <li><a href="review.html">Leave a Comment</a></li>
+            <li><a href="index.html">Home</a></li>
+        </ul>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/deadpool/" target="_blank">
+                <i id="insta" class="fa-brands fa-instagram fa-beat-fade fa-2xl"></i>
+            </a>
+            <a href="https://x.com/deadpool?lang=en" target="_blank">
+                <i id="x" class="fa-brands fa-x-twitter fa-bounce fa-2xl"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Here’s the blank spot for unique page content -->
+    {% block content %}{% endblock %}
+
+    <!-- Footer (appears everywhere) -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="#">CIA (Cyprus In Awesomeness)</a></li>
+                        <li><a href="#">BTS (Banana Tasting Squad)</a></li>
+                        <li><a href="#">NBA (Naughty Bouncing Apples)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Careers</h4>
+                    <ul>
+                        <li><a href="#">Let Us Cook! (Kitchen Job)</a></li>
+                        <li><a href="#">Let Us K*ll! (Mercenary Job)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact <del>Your Mom</del> Us</h4>
+                    <ul>
+                        <li><a href="#">Locate</a></li>
+                        <li><a href="#">Beg for Help</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

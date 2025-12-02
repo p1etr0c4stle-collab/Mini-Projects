@@ -1,0 +1,179 @@
+body {
+    background-color: #ffffeb;
+    padding: 0;
+    margin: 0;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap; /* Makes menu wrap on smaller screens */
+    align-items: center;
+}
+
+.navbar li {
+    margin-left: 15px;
+}
+
+.navbar a {
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: red;
+    background-color: black;
+    border-radius: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Section 1 */
+.section1 {
+    width: 100%;
+    height: 60vh; /* Adjusted height for responsiveness */
+    background: url(About\ Final\ copy.jpg) no-repeat center/cover;
+    border-bottom: 2px solid black;
+}
+
+/* Video Section */
+.center-video {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%; /* Makes the video responsive */
+    height: auto;
+}
+
+/* Container */
+.container-p-h2 {
+    width: 90%; /* Adjust for responsiveness */
+    margin: auto;
+}
+
+h2 {
+    font-size: 28px; /* Reduced for smaller screens */
+}
+
+p {
+    font-size: 16px; /* Adjusted for readability */
+}
+
+/* Footer */
+.footer {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    flex-wrap: nowrap; 
+    background-color: rgb(1, 0, 0); 
+    padding: 50px; 
+    
+}
+h2{
+    margin-left: 40px;
+    margin-top: 80px;
+    font-size: 36px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+p{
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+    line-height: 1.6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+    
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    flex: 1; 
+    text-align: center; 
+    margin: 20px 15px 10px 100px; 
+    color: rgb(191, 0, 0);
+    list-style-type: none;
+    
+}
+ul {
+    list-style-type: none; /* Removes the bullet points */
+}
+
+.footer-col h4 {
+    font-size: 30px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif   ;
+    color: rgb(214, 209, 209);
+    
+}
+
+.footer-col ul li a {
+    font-size: 20px;
+    color: rgb(199, 0, 0);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+    list-style-type: none;
+    white-space: nowrap; /* Prevents text wrapping */
+}
+.footer-col ul li a:hover {
+    color: #fff0f0;
+    padding-left: 10px;
+}
+
+h1{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Media Queries for smaller screens */
+@media (max-width: 768px) {
+    .footer-col ul li a {
+        white-space: normal;
+    }
+    .navbar ul {
+        flex-direction: column; /* Stack menu items */
+    }
+    .navbar a {
+        padding: 10px 5px;
+    }
+
+    .footer-col {
+        max-width: 100%; /* Single column for small screens */
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 22px;
+    }
+    h2 {
+        font-size: 20px;
+    }
+    p {
+        font-size: 14px;
+    }
+}

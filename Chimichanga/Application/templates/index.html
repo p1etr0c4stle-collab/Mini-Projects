@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deadpool's Chimichanga</title>
+    <link rel="icon" href="/static/Images/Deadpoolch.png" type="image/png">
+    <link rel="stylesheet" href="/static/CSStuff/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/72995735e9.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/72995735e9.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik+Wet+Paint&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Chatbot widget goes here -->
+    <div id="chat-widget">
+        <div id="chat-header" onclick="toggleChat()">Need Help?</div>
+        <div id="chat-body" style="display:none;">
+            <div id="chat-messages"></div>
+            <input id="userQ" placeholder="Ask me about the site">
+            <button onclick="askQuestion()">Ask</button>
+            <div id="answer"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='chat.js') }}"></script>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="about.html">About WTF</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="ingredient.html">How to Cook</a></li>
+            <li><a href="review.html">Leave a Comment</a></li>
+            <li><a href="index.html">Home</a></li>
+        </ul>
+        <!-- Social Icons Section -->
+        <div class="social-icons">
+            <a href="https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fdeadpool%2F%3Fhl%3Den" target="_blank">
+                <i id="insta" class="fa-brands fa-instagram fa-beat-fade fa-2xl"></i>
+            </a>
+            <a href="https://x.com/deadpool?lang=en" target="_blank">
+                <i id="x" class="fa-brands fa-x-twitter fa-bounce fa-2xl"></i>
+            </a>
+        </div>
+        
+    </nav>
+    
+    
+    
+
+    <img id="first-img" src="/static/Images/MainPageImage.png" alt="First Image">
+    <img id="second-img" src="/static/Images/half_decade.png" alt="">
+
+    
+    <section class="container">
+        <div class="slider-wrapper">
+            <div class="slider">
+                <img id="chef" src="/static/Images/Chef-psd.png" alt="The Canadian Chef">
+                <img id="ad1" src="/static/Images/Burrit_Fixed.png" alt="The burrito ad">
+                <img id="ad2" src="/static/Images/Burger_ad_fixed.jpg" alt="The Burger_ad">
+                <img id="ad3" src="/static/Images/World of Tacos! copy FIXED.jpg" alt="The world of tacos">
+            </div>
+            <div class="slider-nav">
+                <a href="#chef"></a>
+                <a href="#ad1"></a>
+                <a href="#ad2"></a>
+                <a href="#ad3"></a>
+            </div>
+        </div>
+    </section>
+
+
+    <script>
+        const slider = document.querySelector('.slider');
+        const slides = document.querySelectorAll('.slider img');
+        let currentIndex = 0;
+        const totalSlides = slides.length;
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % totalSlides;
+            const offset = currentIndex * slider.clientWidth;
+            slider.scrollTo({ left: offset, behavior: 'smooth' });
+        }
+
+        setInterval(nextSlide, 3000);
+
+
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const toTop = document.querySelector(".to-top");
+
+            window.addEventListener("scroll", () => {
+                if (window.pageYOffset > 100) {
+                    toTop.classList.add("active");
+                } else {
+                    toTop.classList.remove("active");
+                }
+            });
+
+            toTop.addEventListener("click", (e) => {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+        });
+
+
+        
+
+
+    </script>
+
+
+    <a href="#" class="to-top">
+        <i class="fa-sharp fa-solid fa-arrow-up fa-flip"></i>
+    </a>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="row">
+            <div class="footer-col">
+                <h4>Community</h4>
+                <ul>
+                    <li><a href="#">CIA (Cyprus In Awesomeness)</a></li>
+                    <li><a href="#">BTS (Banana Tasting Squad)</a></li>
+                    <li><a href="#">NBA (Naughty Bouncing Apples)</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Careers</h4>
+                <ul>
+                    <li><a href="#">Let Us Cook! (Kitchern Job)</a></li>
+                    <li><a href="#">Let Us K*ll! (Mercenary Job)</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact <del>Your Mom</del> Us</h4>
+                <ul>
+                    <li><a href="#">Locate</a></li>
+                    <li><a href="#">Beg for Help</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

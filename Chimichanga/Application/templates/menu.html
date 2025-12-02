@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="/static/CSStuff/menu.css">
+    <script src="https://kit.fontawesome.com/72995735e9.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="/static/Images/Deadpoolch.png" type="image/png">
+</head>
+<body>
+    <div class="container">
+        <p class="outside-text">Menu</p>
+        
+        <div class="text-box">
+            <p>Hub</p>
+        </div>
+    </div>
+
+    <script>
+            document.addEventListener("DOMContentLoaded", () => {
+            const toTop = document.querySelector(".to-top");
+
+            window.addEventListener("scroll", () => {
+                if (window.pageYOffset > 100) {
+                    toTop.classList.add("active");
+                } else {
+                    toTop.classList.remove("active");
+                }
+            });
+
+            toTop.addEventListener("click", (e) => {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+        });
+
+    </script>
+    
+    
+    <a href="#" class="to-top">
+        <i class="fa-sharp fa-solid fa-arrow-up fa-flip"></i>
+    </a>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="about.html">About WTF</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="ingredient.html">How to Cook</a></li>
+            <li><a href="review.html">Leave a Comment</a></li>
+            <li><a href="index.html">Home</a></li>
+        </ul>
+        <!-- Social Icons Section -->
+        <div class="social-icons">
+            <a href="https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fdeadpool%2F%3Fhl%3Den" target="_blank">
+                <i id="insta" class="fa-brands fa-instagram fa-beat-fade fa-2xl"></i>
+            </a>
+            <a href="https://x.com/deadpool?lang=en" target="_blank">
+                <i id="x" class="fa-brands fa-x-twitter fa-bounce fa-2xl"></i>
+            </a>
+        </div>
+        
+    </nav>
+
+    <h3 id="burritos">Burritos</h3>
+
+    <div class="First-Two">
+        <div class="california-burrito">
+            <img src="/static/Images/Menu/Burrito/california-burrito.jpg" alt="Califronia">
+            <h4>Califronia Burrito</h4>
+            <p>Price: $14</p>
+        </div>
+        <div class="carne-asada">
+            <img src="/static/Images/Menu/Burrito/Burrito-Carne-Asada.jpg" alt="Carne">
+            <h4>Burrito Carne Asada</h4>
+            <p>Price: $9</p>
+        </div>
+    </div>
+
+    <div class="Second-Two">
+        <div class="mission">
+            <img src="/static/Images/Menu/Burrito/mission-burrito.jpg" alt="Mission">
+            <h4>Mission Burrito</h4>
+            <p>Price: $16</p>
+        </div>
+        <div class="breakfast">
+            <img src="/static/Images/Menu/Burrito/Breakfast-burrito.jpg" alt="Breakfast">
+            <h4>Breakfast Burrito</h4>
+            <p>Price: $13</p>
+        </div>
+    </div>
+
+    <div class="bbq">
+        <img src="/static/Images/Menu/Burrito/KoreanBBQBurrito.jpg" alt="Korean">
+        <h4>Korean BBQ Burrito </h4>
+        <p>Price: $17</p>
+    </div>
+
+
+
+    <h3 id="tacos">Tacos</h3>
+
+    <div class="First-Two-Tacos">
+        <div class="alpastor">
+            <img src="/static/Images/Menu/Tacos/Tacos-al-Pastor.jpg" alt="Pastor">
+            <h4>Tacos Al Pastor</h4>
+            <p>Price: $5</p>
+        </div>
+        <div class="baja">
+            <img src="/static/Images/Menu/Tacos/baja-fish-tacos.jpg" alt="Baja Fish">
+            <h4>Baja Fish Tacos</h4>
+            <p>Price: $4</p>
+        </div>
+    </div>
+
+    <div class="Second-Two-Tacos">
+        <div class="carne-asada-taco">
+            <img src="/static/Images/Menu/Tacos/Carne-Asada-tacos.jpg" alt="Carne Asada Taco">
+            <h4>Carne Asada Tacos </h4>
+            <p>Price: $3</p>
+        </div>
+        <div class="birria">
+            <img src="/static/Images/Menu/Tacos/Birra-Tacos.webp" alt="Birria">
+            <h4>Birria Tacos</h4>
+            <p>Price: $6</p>
+        </div>
+    </div>
+ 
+    <div class="carnitas">
+        <img src="/static/Images/Menu/Tacos/Carnitas-Tacos.webp" alt="Carnitas">
+        <h4>Carnitas Tacos</h4>
+        <p>Price: $2</p>
+    </div>
+
+
+    <h3 id="chimi">Chimichanga</h3>
+
+    <div class="First-Two-Chimi">
+        <div class="beef">
+            <img src="/static/Images/Menu/Chimichangas/Classic-Beef-Chimichanga.jpg" alt="Classic Beef">
+            <h4>Classic Beef Chimichanga</h4>
+            <p>Price: $15</p>
+        </div>
+        <div class="chicken">
+            <img src="/static/Images/Menu/Chimichangas/ChknChsChimi.jpg" alt="Chicken and Cheese">
+            <h4>Chicken and Cheese Chimichanga</h4>
+            <p>Price: $10</p>
+        </div>
+    </div>
+    <div class="Second-Two-Chimi">
+        <div class="shrimp">
+            <img src="/static/Images/Menu/Chimichangas/Shrimp-Chimichanga.jpg" alt="Shrimp">
+            <h4>Shrimp Chimichanga</h4>
+            <p>Price: $12</p>
+        </div>
+        <div class="barbacoa">
+            <img src="/static/Images/Menu/Chimichangas/Barbacoa.webp" alt="Barbacoa">
+            <h4>Barbacoa Chimichanga</h4>
+            <p>Price: $16</p>
+        </div>
+    </div>
+    <div class="carnitas-chimi">
+        <img src="/static/Images/Menu/Chimichangas/carnitas-chimichanga-.jpg" alt="Carnitas Chimichanga">
+        <h4>Carnitas Chimichanga</h4>
+        <p>Price: $11</p>
+    </div>
+
+
+
+
+    <h3 id="burgers">Burgers</h3>
+
+    <div class="First-Two-Burgers">
+        <div class="cheese">
+            <img src="/static/Images/Menu/Burger/cheeseburger-.webp" alt="Cheeseburger">
+            <h4>Cheeseburger</h4>
+            <p>Price: $10</p>
+        </div>
+        <div class="wagyu">
+            <img src="/static/Images/Menu/Burger/Wagyu-Beef.jpg" alt="Wagyu Beef">
+            <h4>Wagyu Beef Burger</h4>
+            <p>Price: $22</p>
+        </div>
+    </div>
+
+    <div class="Second-Two-Burgers">
+        <div class="black">
+            <img src="/static/Images/Menu/Burger/_Black-Truffle.jpg" alt="Black Truffle">
+            <h4>Black Truffle Burger</h4>
+            <p>Price: $55</p>
+        </div>
+        <div class="chili">
+            <img src="/static/Images/Menu/Burger/Chili.jpg" alt="Chili">
+            <h4>Chili Burger</h4>
+            <p>Price: $14</p>
+        </div>
+    </div>
+    <div class="lamb">
+        <img src="/static/Images/Menu/Burger/Lamb.jpg" alt="Lamb">
+        <h4>Lamb Burger</h4>
+        <p>Price: $19</p>
+    </div>
+
+
+
+
+    <h3 id="drink">Drinks</h3>
+
+    <div class="First-Two-Drinks">
+        <div class="beer">
+            <img src="/static/Images/Menu/Drinks/Beer-1024x574.png" alt="Beer">
+            <h4>Beer</h4>
+            <p>Price: $11</p>
+        </div>
+        <div class="coffee">
+            <img src="/static/Images/Menu/Drinks/Coffee.jpg" alt="Coffee">
+            <h4>Coffee</h4>
+            <p>Price: $6</p>
+        </div>
+    </div>
+    <div class="Second-Two-Drinks">
+        <div class="tea">
+            <img src="/static/Images/Menu/Drinks/IcedTea.jpg" alt="Iced Tea">
+            <h4>Iced Tea</h4>
+            <p>Price: $2</p>
+        </div>
+        <div class="water">
+            <img src="/static/Images/Menu/Drinks/Water.png" alt="Water">
+            <h4>Bottled Water</h4>
+            <p>Price: $3</p>
+        </div>
+    </div>
+    <div class="soft">
+        <img src="/static/Images/Menu/Drinks/Soft-Drinks.jpg" alt="Soft Drinks">
+        <h4>Soft Drinks</h4>
+        <p>Price: $4</p>
+    </div>
+
+
+
+    <h3 id="app">Appetizers</h3>
+
+    <div class="First-Two-Apps">
+        <div class="bru">
+            <img src="/static/Images/Menu/Appetizers/Bruschetta.jpg" alt="Bruschetta">
+            <h4>Bruschetta</h4>
+            <p>Price: $8</p>
+        </div>
+        <div class="stuffed">
+            <img src="/static/Images/Menu/Appetizers/StuffedMushroom.jpg" alt="Stuffed Mushrooms">
+            <h4>Stuffed Mushrooms</h4>
+            <p>Price: $15</p>
+        </div>
+    </div>
+    <div class="Second-Two-Apps">
+        <div class="chicken-wings">
+            <img src="/static/Images/Menu/Appetizers/Chicken Wings.jpg" alt="Chicken Wings">
+            <h4>Chicken Wings</h4>
+            <p>Price: $13</p>
+        </div>
+        <div class="nachos">
+            <img src="/static/Images/Menu/Appetizers/Nachos.jpg" alt="Nachos">
+            <h4>Nachos</h4>
+            <p>Price: $18</p>
+        </div>
+    </div>
+    <div class="Third-Two-Apps">
+        <div class="ed">
+            <img src="/static/Images/Menu/Appetizers/Edamame.jpg" alt="Edamame">
+            <h4>Edamame</h4>
+            <p>Price: $7</p>
+        </div>
+        <div class="calamari">
+            <img src="/static/Images/Menu/Appetizers/Calamari.jpg" alt="Calamari">
+            <h4>Calamari</h4>
+            <p>Price: $15</p>
+        </div>
+    </div>
+    <div class="fries">
+        <img src="/static/Images/Menu/Appetizers/Fries.webp" alt="Fries">
+        <h4>French Fries</h4>
+        <p>Price: $6</p>
+    </div>
+
+
+
+    <h3 id="salad">Salad</h3>
+
+    <div class="First-Two-Salads">
+        <div class="caesar">
+            <img src="/static/Images/Menu/Salad/Caesar_Salad_715_x_477.webp" alt="Caesar">
+            <h4>Caesar</h4>
+            <p>Price: $13</p>
+        </div>
+        <div class="cob">
+            <img src="/static/Images/Menu/Salad/Cobb-Salad-main.webp" alt="Cobb">
+            <h4>Cobb Salad</h4>
+            <p>Price: $18</p>
+        </div>
+    </div>
+    <div class="Second-Two-Salads">
+        <div class="greek">
+            <img src="/static/Images/Menu/Salad/Greek-Salad.jpg" alt="Greek">
+            <h4>Greek Salad</h4>
+            <p>Price: $10</p>
+        </div>
+        <div class="waldorf">
+            <img src="/static/Images/Menu/Salad/Waldorf-Salad-kfzm-superJumbo.jpg" alt="Waldorf">
+            <h4>Waldorf Salad</h4>
+            <p>Price: $11</p>
+        </div>
+    </div>
+    <div class="Third-Two-Salads">
+        <div class="nico">
+            <img src="/static/Images/Menu/Salad/Niçoise Salad.webp" alt="Niçoise Salad">
+            <h4>Niçoise Salad</h4>
+            <p>Price: $20</p>
+        </div>
+        <div class="garden">
+            <img src="/static/Images/Menu/Salad/Garden.jpg" alt="Garden">
+            <h4>Garden</h4>
+            <p>Price: $9</p>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="#">CIA (Cyprus In Awesomeness)</a></li>
+                        <li><a href="#">BTS (Banana Tasting Squad)</a></li>
+                        <li><a href="#">NBA (Naughty Bouncing Apples)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Careers</h4>
+                    <ul>
+                        <li><a href="#">Let Us Cook! (Kitchern Job)</a></li>
+                        <li><a href="#">Let Us K*ll! (Mercenary Job)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact <del>Your Mom</del> Us</h4>
+                    <ul>
+                        <li><a href="#">Locate</a></li>
+                        <li><a href="#">Beg for Help</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

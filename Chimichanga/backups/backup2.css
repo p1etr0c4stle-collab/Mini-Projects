@@ -1,0 +1,252 @@
+figure img {
+    width: 304px;
+    height: 231px;
+}
+
+@font-face {
+    font-family: 'Angry Monsta';
+    src: url('Fonts/ANGRYMONSTA.otf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Funny Moment';
+    src: url('Fonts/Demofunnymoment-nArrV.otf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Brewsky';
+    src: url('Fonts/Brewsky.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Highwa To Heck';
+    src: url('Fonts/HighwaToHeck.otf') format('truetype');
+}
+
+h1 {
+    font-family: 'Highwa To Heck';
+    font-size: 100px;
+}
+
+body {
+    background-color: #FFF9C4;
+    padding: 0;
+    margin: 0;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid black;
+    padding: 10px 30px;
+}
+
+.navbar a {
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.navbar a:hover {
+    color: red;
+    background-color: black;
+    border-radius: 15px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.navbar li {
+    margin-left: 20px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 40px;
+    background-color: #0c0c0c;
+    text-align: center;
+    border-radius: 50%;
+    color: #cc0000;
+    transition: all 0.5s ease;
+}
+
+.social-icons a i {
+    font-size: 1.5em;
+}
+.social-icons a:hover{
+    color: #000 !important;
+    background-color: rgb(182, 0, 0);
+}
+
+/* Sections */
+.section1 {
+    margin-top: 10px;
+    width: 100%;
+    height: 100vh;
+    background: url(Images/Wallpaper\ REAL.png) no-repeat center/cover;
+}
+
+.content {
+    position: absolute;
+    top: 20%;
+    left: 2%;
+    color: white;
+    text-align: left;
+}
+
+.content h4 {
+    font-size: 37px;
+    margin-bottom: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.section2 {
+    width: 100%;
+    height: 50vh;
+    background: url(Images/half_decade.png) no-repeat center/cover;
+}
+
+/* Slider */
+.container {
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+.slider-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+.slider {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+
+.slider img {
+    flex: 1 0 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider-nav {
+    display: flex;
+    gap: 1rem;
+    position: absolute;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.slider-nav a {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: #fff;
+    opacity: 0.75;
+    transition: opacity 250ms ease;
+}
+
+.slider-nav a:hover {
+    opacity: 1;
+}
+
+/* Footer */
+.footer {
+    background-color: rgb(92, 0, 0);
+    padding: 70px 0;
+}
+
+.footer-container {
+    width: 100%;
+    max-width: 1170px;
+    margin: auto;
+}
+
+.row ul {
+    list-style: none;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+/* Footer */
+.footer {
+    background-color: rgb(128, 0, 0);
+    padding: 70px 0 90px 0; /* Add more padding at the bottom */
+}
+
+.footer-col {
+    width: 25%;
+    padding: 0 15px;
+}
+
+.footer-col h4 {
+    font-size: 23px;
+    color: #000;
+    margin-bottom: 35px;
+    position: relative;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif   ;
+}
+
+.footer-col h4::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    background-color: #020001;
+    height: 2px;
+    width: 50px;
+}
+
+.footer-col ul li:not(:last-child) {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    font-size: 17px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #200000;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #ffffff;
+    padding-left: 10px;
+}
+
+@media (max-width: 767px) {
+    .footer-col {
+        width: 50%;
+        margin-bottom: 35px;
+    }
+}

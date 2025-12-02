@@ -1,0 +1,257 @@
+/* Global Styling */
+body {
+    background-color: #ffd5d5;
+    padding: 0;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 1px solid black;
+    background-color: #000000;
+    flex-wrap: wrap;
+}
+
+.navbar ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    margin: 5px;
+}
+
+.navbar a {
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+    padding: 10px;
+    font-weight: bold;
+    text-align: center;
+    display: block;
+}
+
+.navbar a:hover {
+    color: rgb(0, 0, 0);
+    background-color: rgb(254, 0, 0);
+    border-radius: 15px;
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+/* Responsive Typography */
+h1, h2{
+    text-align: center;
+}
+#chicken {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bolder;
+}
+/* Images */
+.second_img {
+    max-width: 100%;
+    height: auto;
+    margin: 10px auto;
+    display: block;
+}
+.first_img{
+    max-width: 60%;
+    height: auto;
+    display: block;
+    margin: 6px auto;
+    
+}
+
+.info-container {
+    display: flex;
+    justify-content: space-between; /* Ensures space between the two sections */
+    gap: 15px; /* Space between Ingredients and Nutrition sections */
+    margin-left: 30px;
+}
+
+.ingredients, .nutrition {
+    flex: 1; /* Ensures both sections take up equal width */
+}
+
+.ingredients h2, .nutrition h2 {
+    text-align: center; /* Aligns the headings to the center */
+}
+
+.ingredients ul, .nutrition ul {
+    list-style-type: none; /* Removes bullets for both lists */
+    padding: 0; /* Removes extra padding */
+    font-size: 20px;
+}
+
+
+/* Instructions */
+.instructions {
+    background-color: rgb(255, 248, 248); /* Light pink background */
+    padding: 20px; /* Add padding inside the container */
+    border-radius: 10px; /* Round the edges */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.instructions ol {
+    list-style: none; /* Remove default list styling */
+    padding-left: 0; /* Remove default padding */
+    margin-left: 0; /* Align list to the left */
+    font-size: 16px; /* Adjust font size for readability */
+    line-height: 2.5; /* Improve line spacing */
+}
+
+.instructions li {
+    display: flex; /* Use flexbox for alignment */
+    align-items: flex-start; /* Align number and text at the top */
+    font-size: 20px; /* Larger font size */
+    line-height: 1.8; /* Adjust line spacing */
+    margin-bottom: 10px; /* Add space between items */
+}
+
+.instructions li::before {
+    min-width: 30px; /* Reserve space for numbers */
+    text-align: right; /* Align numbers to the right */
+    font-weight: bold; /* Optional: Make numbers bold */
+    font-size: 25px; /* Match font size to text */
+}
+
+
+
+/* Footer */
+.footer {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    flex-wrap: nowrap; 
+    background-color: rgb(255, 156, 156); 
+    padding: 50px; 
+    
+}
+h2{
+    margin-left: 40px;
+    margin-top: 80px;
+    font-size: 36px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+p{
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+    line-height: 1.6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+    
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    flex: 1; 
+    text-align: center; 
+    margin: 20px 15px 10px 100px; 
+    color: rgb(65, 0, 0);
+    list-style-type: none;
+    
+}
+ul {
+    list-style-type: none; /* Removes the bullet points */
+}
+
+.footer-col h4 {
+    font-size: 30px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif   ;
+    color: rgb(0, 0, 0);
+    
+}
+
+.footer-col ul li a {
+    font-size: 20px;
+    color: rgb(37, 0, 0);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+    list-style-type: none;
+    white-space: nowrap; /* Prevents text wrapping */
+}
+.footer-col ul li a:hover {
+    color: #7d0000;
+    padding-left: 10px;
+}
+
+
+/* Scroll-to-Top Button */
+.to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #cc0000;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    z-index: 1000;
+}
+
+.to-top.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #chicken {
+        font-size: 40px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-col {
+        flex: 1 1 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .first_img {
+        width: 90%;
+    }
+
+    #chicken {
+        font-size: 30px;
+    }
+}

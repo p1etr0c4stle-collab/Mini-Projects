@@ -1,0 +1,1124 @@
+body {
+    background-color: #000000;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center; /* Centers both items horizontally */
+    gap: 10px; /* Space between outside and inside text */
+
+}
+
+.text-box {
+    display: flex; /* Allows flex properties for vertical centering */
+    align-items: center; /* Centers text vertically */
+    justify-content: center; /* Centers text horizontally */
+    border: 2px solid #333;
+    padding: 10px;
+    background-color: #f6a000;
+    border-radius: 8px;
+    width: 80px;
+    height: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.outside-text {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    padding: 10px 30px;
+}
+
+.navbar a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.navbar a:hover {
+    color: rgb(0, 0, 0);
+    background-color: #f6a000;
+    border-radius: 15px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.navbar li {
+    margin-left: 20px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 40px;
+    background-color: #ffffff;
+    text-align: center;
+    border-radius: 50%;
+    color: #000000;
+    transition: all 0.5s ease;
+}
+
+.social-icons a i {
+    font-size: 1.5em;
+}
+.social-icons a:hover{
+    color:  #f6a000 !important;
+    background-color: rgb(0, 0, 0);
+}
+
+/* Footer */
+.footer {
+    background-color: rgb(174, 0, 0);
+    padding: 70px 0;
+}
+
+.footer-container {
+    width: 100%;
+    max-width: 1170px;
+    margin: auto;
+}
+
+.row ul {
+    list-style: none;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+/* Footer */
+.footer {
+    background-color: #f6a000;
+    padding: 70px 0 90px 0; /* Add more padding at the bottom */
+}
+
+.footer-col {
+    width: 25%;
+    padding: 0 15px;
+}
+
+.footer-col h4 {
+    font-size: 23px;
+    color: #000;
+    margin-bottom: 35px;
+    position: relative;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif   ;
+}
+
+.footer-col h4::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    background-color: #020001;
+    height: 2px;
+    width: 50px;
+}
+
+.footer-col ul li:not(:last-child) {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    font-size: 17px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #200000;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #ffffff;
+    padding-left: 10px;
+}
+
+@media (max-width: 767px) {
+    .footer-col {
+        width: 50%;
+        margin-bottom: 35px;
+    }
+}
+
+
+#burritos{
+    color: white;
+    margin-top: 40px;
+    font-size: 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 30px;
+}
+.california-burrito img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.california-burrito h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.california-burrito p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.carne-asada img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.carne-asada h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.carne-asada p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.First-Two{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    margin-bottom: 100px;
+}
+
+
+.Second-Two{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.mission img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.mission h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.mission p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.breakfast img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.breakfast h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.breakfast p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.bbq img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.bbq h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.bbq p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+#tacos{
+    color: white;
+    margin-top: 40px;
+    font-size: 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 30px;
+}
+.First-Two-Tacos{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.alpastor img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.alpastor h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.alpastor p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.baja img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.baja h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.baja p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Second-Two-Tacos{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.carne-asada-taco img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.carne-asada-taco h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.carne-asada-taco p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.birria img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.birria h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.birria p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.carnitas img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.carnitas h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.carnitas p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+#chimi{
+    color: white;
+    margin-top: 40px;
+    font-size: 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 30px;
+}
+.First-Two-Chimi{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.beef img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.beef h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.beef p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.chicken img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.chicken h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.chicken p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Second-Two-Chimi{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.shrimp img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.shrimp h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.shrimp p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.barbacoa img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.barbacoa h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.barbacoa p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.carnitas-chimi img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.carnitas-chimi h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.carnitas-chimi p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+
+#burgers{
+    color: white;
+    margin-top: 40px;
+    font-size: 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 30px;
+}
+.First-Two-Burgers{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.cheese img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.cheese h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.cheese p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.wagyu img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.wagyu h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.wagyu p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Second-Two-Burgers{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.black img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.black h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.black p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.chili img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.chili h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.chili p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.lamb img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.lamb h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.lamb p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+#drink{
+    color: white;
+    margin-top: 40px;
+    font-size: 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 30px;
+}
+.First-Two-Drinks{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.beer img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.beer h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.beer p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.coffee img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.coffee h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.coffee p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Second-Two-Drinks{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.tea img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.tea h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.tea p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.water img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.water h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.water p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.soft img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.soft h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.soft p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+#app{
+    color: white;
+    margin-top: 40px;
+    font-size: 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 30px;
+}
+.First-Two-Apps{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.bru img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.bru h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.bru p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.stuffed img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.stuffed h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.stuffed p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Second-Two-Apps{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.chicken-wings img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.chicken-wings h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.chicken-wings p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.nachos img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.nachos h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.nachos p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.Third-Two-Apps{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.ed img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.ed h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.ed p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.calamari img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.calamari h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.calamari p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.fries img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.fries h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.fries p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+#salad{
+    color: white;
+    margin-top: 40px;
+    font-size: 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 30px;
+}
+.First-Two-Salads{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.caesar img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.caesar h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.caesar p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.cob img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.cob h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.cob p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Second-Two-Salads{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.greek img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.greek h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.greek p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.waldorf img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.waldorf h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.waldorf p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.Third-Two-Salads{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.nico img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+}
+.nico h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.nico p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.garden img{
+    width: 500px;
+    height: 300px;
+    margin-left: 40px;
+    margin-right: 60px;
+}
+.garden h4{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.garden p{
+    color: rgb(49, 149, 255);
+    margin-left: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #cc0000; /* Background color of the button */
+    color: white; /* Icon color */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    opacity: 0; /* Initially hidden */
+    visibility: hidden; /* Initially hidden */
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1000;
+}
+
+.to-top.active {
+    opacity: 1; /* Make it visible */
+    visibility: visible; /* Make it clickable */
+}
+
+.to-top i {
+    font-size: 20px; /* Adjust icon size */
+}
+
+
+/* General Mobile-Friendly Adjustments */
+@media (max-width: 768px) {
+    /* Navbar adjustments */
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .navbar a {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    /* Flex containers (e.g., .First-Two, .Second-Two) to stack elements vertically */
+    .First-Two, .Second-Two, 
+    .First-Two-Tacos, .Second-Two-Tacos, 
+    .First-Two-Chimi, .Second-Two-Chimi, 
+    .First-Two-Burgers, .Second-Two-Burgers, 
+    .First-Two-Drinks, .Second-Two-Drinks, 
+    .First-Two-Apps, .Second-Two-Apps, 
+    .First-Two-Salads, .Second-Two-Salads {
+        flex-direction: column;
+        gap: 20px; /* Add space between stacked items */
+    }
+
+    /* Adjust text and image sizes for better readability */
+    img {
+        width: 100%;
+        height: auto; /* Maintain aspect ratio */
+    }
+
+    .text-box {
+        font-size: 20px;
+        padding: 8px;
+        width: 100%; /* Expand to fit container */
+    }
+
+    #burritos, #tacos, #chimi, #burgers, #drink, #app, #salad {
+        font-size: 30px;
+        text-align: center;
+    }
+}
+
+/* Tablet Adjustments */
+@media (max-width: 1024px) {
+    .First-Two, .Second-Two,
+    .First-Two-Tacos, .Second-Two-Tacos,
+    .First-Two-Chimi, .Second-Two-Chimi,
+    .First-Two-Burgers, .Second-Two-Burgers,
+    .First-Two-Drinks, .Second-Two-Drinks,
+    .First-Two-Apps, .Second-Two-Apps,
+    .First-Two-Salads, .Second-Two-Salads {
+        flex-wrap: wrap; /* Allow wrapping for items */
+        gap: 15px;
+    }
+
+    .footer-col {
+        width: 50%; /* Reduce column width for two per row */
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+/* Small Screen Adjustments */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .footer {
+        padding: 40px 0;
+        text-align: center;
+    }
+
+    .footer-col {
+        width: 100%; /* Single column layout for small screens */
+    }
+
+    .text-box {
+        font-size: 16px;
+        padding: 6px;
+    }
+}

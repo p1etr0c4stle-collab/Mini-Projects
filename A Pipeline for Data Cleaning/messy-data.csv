@@ -1,0 +1,10 @@
+ID,Date,Product_Name,Price,Quantity,Customer_Email
+101,2024-05-15,Laptop Pro, 1200.50 ,2,john.doe@email.com
+102,15/05/2024,Desktop Base,950.00, 1 ,jane.smith@email.com
+103,2024-05-16,Mouse Wireless, 25,3,alice.jones@email.com
+104,2024-05-17,"Keyboard Mechanical", 150.99,1.5,bob.brown@email.com
+105,2024-05-15,Laptop Pro, 1200.50 ,2,john.doe@email.com
+106,17-May-2024,Monitor 4K,450,2,,
+107,2024/05/18,Webcam HD, 35.0 ,4,chris.green@email.com
+108,,"Headphones BT", 80USD, 1,dana.white@email.com
+109,2024-05-19,Laptop Pro, 1200.50 ,2,john.doe@email.com
